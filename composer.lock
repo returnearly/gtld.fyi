@@ -554,16 +554,16 @@
         },
         {
             "name": "illuminate/conditionable",
-            "version": "v13.45.0",
+            "version": "v13.49.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/conditionable.git",
-                "reference": "d5f1816d594dd76225352fa44ef358162f05334b"
+                "reference": "19dceb3868ceae88b68835b30d26af9c24c78882"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/conditionable/zipball/d5f1816d594dd76225352fa44ef358162f05334b",
-                "reference": "d5f1816d594dd76225352fa44ef358162f05334b",
+                "url": "https://api.github.com/repos/illuminate/conditionable/zipball/19dceb3868ceae88b68835b30d26af9c24c78882",
+                "reference": "19dceb3868ceae88b68835b30d26af9c24c78882",
                 "shasum": ""
             },
             "require": {
@@ -596,7 +596,7 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-10-06T02:42:44+00:00"
+            "time": "2026-12-14T15:38:21+00:00"
         },
         {
             "name": "illuminate/console",
